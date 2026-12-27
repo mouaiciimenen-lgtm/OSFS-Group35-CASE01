@@ -13,13 +13,13 @@ L'objectif est de mener une contre-expertise indépendante afin de vérifier les m
 
 ### 3. Organisation et contributions du groupe
 
-- Étudiant 1 – Ikram Beghiah : Analyse des images avec Fiji/ImageJ et interprétation des résultats.
+- Étudiant 1 - Analyse des images avec Fiji/ImageJ et interprétation des résultats.
 
-- Étudiant 2 – Lydia Seraiaia : Analyse des données avec Python et Google Colab, nettoyage et comparaison des résultats.
+- Étudiant 2 -  Analyse des données avec Python et Google Colab, nettoyage et comparaison des résultats.
 
-- Étudiant 3 – Hanaa Touati : Rédaction du README.md : introduction, objectifs et méthodologie.
+- Étudiant 3 - Rédaction du README.md : introduction, objectifs et méthodologie.
 
-- Étudiant 4 – MOUAICI Imene : Rédaction du README.md : présentation et interprétation des résultats des trois analyses, discussion et conclusion. Gestion du projet avec Git et GitHub.
+- Étudiant 4 - Rédaction du README.md : présentation et interprétation des résultats des trois analyses, discussion et conclusion. Gestion du projet avec Git et GitHub.
 
 ###5. Méthodologie générale
 
