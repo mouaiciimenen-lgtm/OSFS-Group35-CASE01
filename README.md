@@ -3,9 +3,10 @@ Audit of EpCAM Analysis in Colorectal Cancer Images
 
 ###1. Introduction
 
-This project focuses on the independent analysis and evaluation of EpCAM expression in simulated colorectal cancer (CRC) images.
-Two laboratories, Northbridge and Westhaven, reported different results concerning EpCAM expression. Our group conducted an independent analysis using Fiji/ImageJ and Python to examine the available images and measurements, assess data quality, and compare the results reported by both laboratories.
-The aim is to determine whether the available experimental evidence supports the conclusions of the two laboratories.
+Ce projet porte sur l’analyse et l’évaluation indépendantes de l’expression d’EpCAM dans des images simulées de cancer colorectal (CCR). Deux laboratoires, Northbridge et Westhaven, ont rapporté des résultats différents concernant l’expression d’EpCAM.
+
+Notre groupe a réalisé une analyse indépendante à l’aide de Fiji/ImageJ et de Python afin d’examiner les images et les mesures disponibles, d’évaluer la qualité des données et de comparer les résultats rapportés par les deux laboratoires. L’objectif est de déterminer si les preuves expérimentales disponibles permettent de soutenir les conclusions des deux laboratoires.
+
 ###2. Objectifs
 
 L'objectif est de mener une contre-expertise indépendante afin de vérifier les mesures des deux laboratoires, d'évaluer la qualité des données et de comparer les résultats obtenus. Cette analyse vise également à identifier les incohérences, déterminer quelles conclusions sont soutenues par les données et préciser les limites de l'étude.
